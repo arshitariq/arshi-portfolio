@@ -17,7 +17,7 @@ export default function Hero() {
 
   useEffect(() => {
     const current = roles[roleIdx];
-    let timeout;
+let timeout: ReturnType<typeof setTimeout>;
 
     if (typing) {
       if (displayed.length < current.length) {
